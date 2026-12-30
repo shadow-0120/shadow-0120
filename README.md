@@ -13,13 +13,7 @@ I'm a full-stack developer. I build inventory, traceability and order software f
 
 ## Recent client work
 
-I worked on these as a full-stack developer within a team. The code is private, so the links go to the project pages.
-
-| Project | What it is |
-|---|---|
-| [Fish@Hom](https://koussai.com/work/fish-at-hom) | Seafood marketplace for London, with a partner portal for stock, orders and payouts |
-| [ISH Seafood](https://koussai.com/work/ish-seafood) | Trade site for a Billingsgate Market wholesaler, with a searchable catalogue and daily menu |
-| [Prompt Pay Capital](https://koussai.com/work/prompt-pay-capital) | Product site for a UK card payments provider, with an instant quote calculator |
+Recent projects for UK businesses include a seafood marketplace, a wholesale trade site and a card payments website. I worked on them as a full-stack developer within a team, and the code is private.
 
 ## Tools
 
